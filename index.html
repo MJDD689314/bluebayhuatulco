@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blue Bay Casas | Residencias en Condominio en Santa Cruz Huatulco, Oaxaca</title>
+  <meta name="description" content="Últimas 2 residencias disponibles en Blue Bay Casas, Santa Cruz Huatulco. Casa 12 amueblada llave en mano ($369,000 USD) y Casa 3 en obra gris ($300,000 USD)." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              900: '#091A2B',
+              800: '#0F2942',
+              700: '#173B5E',
+            },
+            bay: {
+              600: '#0E7490',
+              500: '#06B6D4',
+              100: '#CFFAFE',
+              50: '#ECFEFF',
+            },
+            sand: {
+              50: '#FAF8F5',
+              100: '#F3EFEA',
+              200: '#E5DEC9',
+              500: '#C59B27',
+              600: '#A67F1B',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .lot-available {
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .lot-available:hover {
+      filter: brightness(1.08);
+      stroke-width: 3px;
+    }
+  </style>
+</head>
+<body class="bg-sand-50 text-slate-800 font-sans antialiased selection:bg-bay-600 selection:text-white overflow-x-hidden">
+
+  <!-- 1. NAVBAR -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-b border-sand-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-2">
+        <a href="#inicio" class="flex items-center gap-2.5 sm:gap-3 group min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-navy-800 text-sand-500 flex items-center justify-center shadow-md group-hover:bg-bay-600 group-hover:text-white transition shrink-0">
+            <i class="fa-solid fa-compass text-lg"></i>
+          </div>
+          <div class="min-w-0">
+            <span class="font-serif font-bold text-lg sm:text-xl tracking-tight text-navy-800 block leading-none truncate">BLUE BAY CASAS</span>
+            <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-bay-600 font-semibold block truncate">Santa Cruz Huatulco</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+          <a href="#desarrollo" class="hover:text-bay-600 transition" data-i18n="nav_dev">El Desarrollo</a>
+          <a href="#masterplan" class="hover:text-bay-600 transition" data-i18n="nav_map">Plano del Conjunto</a>
+          <a href="#casa-12" class="hover:text-bay-600 transition font-semibold text-navy-800" data-i18n="nav_c12">Casa 12</a>
+          <a href="#casa-3" class="hover:text-bay-600 transition font-semibold text-navy-800" data-i18n="nav_c3">Casa 3</a>
+          <a href="#comparativa" class="hover:text-bay-600 transition" data-i18n="nav_comp">Comparativa</a>
+          <a href="#contacto" class="hover:text-bay-600 transition" data-i18n="nav_contact">Contacto</a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <button type="button" id="langToggle" onclick="toggleLanguage()" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-navy-800 hover:bg-sand-100 transition flex items-center gap-1.5" title="Cambiar idioma / Switch language">
+            <i class="fa-solid fa-globe text-bay-600"></i>
+            <span id="langLabel">EN</span>
+          </button>
+
+          <a href="https://wa.me/528991575382?text=Hola%20Ing.%20Mart%C3%ADn%20Dennis,%20me%20interesa%20recibir%20informaci%C3%B3n%20sobre%20las%20casas%20en%20venta%20en%20Blue%20Bay%20Casas%20Huatulco." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span data-i18n="nav_wa">WhatsApp Directo</span>
+          </a>
+
+          <button type="button" id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-navy-800 hover:bg-sand-100 focus:outline-none" aria-label="Abrir menú">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-sand-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#desarrollo" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-sand-100" data-i18n="nav_dev">El Desarrollo</a>
+      <a href="#masterplan" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-sand-100" data-i18n="nav_map">Plano del Conjunto</a>
+      <a href="#casa-12" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-navy-800 bg-bay-50" data-i18n="nav_c12_m">Casa 12 — Amueblada ($369,000 USD)</a>
+      <a href="#casa-3" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-navy-800 bg-sand-100" data-i18n="nav_c3_m">Casa 3 — Obra Gris ($300,000 USD)</a>
+      <a href="#comparativa" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-sand-100" data-i18n="nav_comp_m">Tabla Comparativa</a>
+      <a href="#contacto" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-sand-100" data-i18n="nav_contact_m">Agendar Visita / Contacto</a>
+    </div>
+  </header>
+
+  <!-- 2. HERO -->
+  <section id="inicio" class="relative pt-28 pb-16 lg:pt-36 lg:pb-24 bg-navy-900 text-white overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img
+        src="img/hero-bg.webp"
+        onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/0F2942/FFFFFF?text=Blue+Bay+Casas+Huatulco';"
+        alt="Vista de Blue Bay Casas Huatulco"
+        class="w-full h-full object-cover opacity-40"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-navy-900 via-navy-900/85 to-navy-800/60"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm text-xs font-semibold tracking-wider uppercase text-bay-100 mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping shrink-0"></span>
+          <span data-i18n="hero_badge">Régimen en Condominio • Santa Cruz Huatulco, Oaxaca</span>
+        </div>
+
+        <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6" data-i18n="hero_title">
+          Exclusividad y Plusvalía en <span class="text-sand-500">Bahías de Huatulco</span>
+        </h1>
+
+        <p class="text-base sm:text-xl text-slate-200 leading-relaxed mb-8 font-light" data-i18n="hero_sub">
+          Privada residencial boutique de solo <strong>12 residencias</strong> sobre <strong>2,526.38 m²</strong> en el Sector M. Últimas <strong>2 unidades disponibles</strong> listas para escriturar: <strong>Casa 12</strong> (Terminada y Amueblada) y <strong>Casa 3</strong> (En Obra Gris).
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 mb-12">
+          <a href="#propiedades" class="inline-flex items-center justify-center gap-2 bg-sand-500 hover:bg-sand-600 text-navy-900 font-bold px-7 py-4 rounded-xl shadow-lg transition text-base">
+            <span data-i18n="hero_cta1">Ver Últimas 2 Casas</span>
+            <i class="fa-solid fa-arrow-down"></i>
+          </a>
+          <a href="#contacto" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-7 py-4 rounded-xl backdrop-blur-sm transition text-base">
+            <i class="fa-regular fa-calendar-check text-bay-500"></i>
+            <span data-i18n="hero_cta2">Agendar Visita o Videollamada</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 pt-6 border-t border-white/15">
+        <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-4 border border-white/10 min-w-0">
+          <p class="text-xs uppercase tracking-wider text-slate-300" data-i18n="stat1_lbl">Baja Densidad</p>
+          <p class="text-xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="stat1_val">12 Casas</p>
+          <p class="text-xs text-bay-500 mt-0.5" data-i18n="stat1_sub">Solo 2 disponibles (Núm. 12 y 3)</p>
+        </div>
+        <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-4 border border-white/10 min-w-0">
+          <p class="text-xs uppercase tracking-wider text-slate-300" data-i18n="stat2_lbl">Superficie Total</p>
+          <p class="text-xl sm:text-3xl font-serif font-bold text-white mt-1">2,526.38 m²</p>
+          <p class="text-xs text-slate-300 mt-0.5">Lote 19, Mz. 7, Sector "M"</p>
+        </div>
+        <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-4 border border-white/10 min-w-0">
+          <p class="text-xs uppercase tracking-wider text-slate-300" data-i18n="stat3_lbl">Áreas Comunes (52%)</p>
+          <p class="text-xl sm:text-3xl font-serif font-bold text-white mt-1">1,313.92 m²</p>
+          <p class="text-xs text-slate-300 mt-0.5" data-i18n="stat3_sub">Alberca, palapa y 601 m² verdes</p>
+        </div>
+        <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-4 border border-white/10 min-w-0">
+          <p class="text-xs uppercase tracking-wider text-slate-300" data-i18n="stat4_lbl">Certeza Jurídica</p>
+          <p class="text-xl sm:text-3xl font-serif font-bold text-sand-500 mt-1">FONATUR</p>
+          <p class="text-xs text-slate-300 mt-0.5" data-i18n="stat4_sub">Normativa urbana y condominio</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 mt-6">
+        <a href="https://www.youtube.com/watch?v=BWEzceBCOy4" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-red-600 hover:bg-red-700 text-white font-semibold px-6 py-3.5 rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+          <i class="fa-brands fa-youtube text-xl"></i>
+          <span data-i18n="vid_location">Video Ubicación y Entorno</span>
+        </a>
+        <a href="https://www.youtube.com/watch?v=5uAjHW8toWU" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-gray-100 text-red-600 border border-red-200 font-semibold px-6 py-3.5 rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+          <i class="fa-brands fa-youtube text-xl"></i>
+          <span data-i18n="vid_model">Video Casa Muestra (Interior)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. DESARROLLO -->
+  <section id="desarrollo" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 space-y-6 min-w-0">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-bay-600" data-i18n="dev_tag">Ubicación Estratégica & Arquitectura</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-800 leading-tight" data-i18n="dev_title">
+            Un enclave privado diseñado bajo los lineamientos de FONATUR
+          </h2>
+          <p class="text-slate-600 leading-relaxed" data-i18n="dev_p1">
+            <strong>Blue Bay Casas</strong> se ubica en el <strong>Lote 19, Manzana 7, Sector "M"</strong> en Santa Cruz Huatulco, con acceso directo desde <strong>Vialidad 5</strong>.
+          </p>
+          <p class="text-slate-600 leading-relaxed" data-i18n="dev_p2">
+            Más de la mitad del terreno (<strong>52.01%</strong>) está destinada a áreas comunes y espacios abiertos bajo el <strong>Régimen de Propiedad en Condominio</strong>.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-sand-50 border border-sand-200">
+              <div class="w-10 h-10 rounded-xl bg-bay-100 text-bay-600 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-person-swimming text-lg"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-navy-800 text-sm" data-i18n="am1_t">Alberca Recreativa</h4>
+                <p class="text-xs text-slate-600 mt-0.5" data-i18n="am1_d">71.25 m² en el corazón del conjunto.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-sand-50 border border-sand-200">
+              <div class="w-10 h-10 rounded-xl bg-amber-100 text-sand-600 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-umbrella-beach text-lg"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-navy-800 text-sm" data-i18n="am2_t">Palapa Social</h4>
+                <p class="text-xs text-slate-600 mt-0.5" data-i18n="am2_d">85.96 m² de área cubierta para convivencia.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-sand-50 border border-sand-200">
+              <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-tree text-lg"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-navy-800 text-sm" data-i18n="am3_t">Jardines y Andadores</h4>
+                <p class="text-xs text-slate-600 mt-0.5" data-i18n="am3_d">601.61 m² de áreas verdes arboladas.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-sand-50 border border-sand-200">
+              <div class="w-10 h-10 rounded-xl bg-slate-200 text-navy-800 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-shield-halved text-lg"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-navy-800 text-sm" data-i18n="am4_t">Infraestructura Completa</h4>
+                <p class="text-xs text-slate-600 mt-0.5" data-i18n="am4_d">462.02 m² de vialidades interiores y cisterna común.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 min-w-0">
+          <div class="bg-navy-800 text-white rounded-3xl p-6 sm:p-8 shadow-xl">
+            <div class="flex items-center justify-between gap-2 border-b border-white/15 pb-4 mb-6">
+              <div>
+                <span class="text-xs uppercase tracking-widest text-sand-500 font-bold" data-i18n="conn_tag">Conectividad en Huatulco</span>
+                <h3 class="font-serif text-2xl font-bold mt-1">Sector "M" • Santa Cruz</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-bay-600 text-xs font-semibold shrink-0">15°45'54" N</span>
+            </div>
+
+            <div class="space-y-4 mb-6 text-sm">
+              <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-white/10">
+                <span data-i18n="dist1"><i class="fa-solid fa-water text-bay-500 mr-2"></i>Bahía Santa Cruz y Marina</span>
+                <span class="text-xs font-bold bg-sand-500 text-navy-900 px-2.5 py-1 rounded-lg shrink-0" data-i18n="min4">4 min</span>
+              </div>
+              <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-white/10">
+                <span data-i18n="dist2"><i class="fa-solid fa-store text-bay-500 mr-2"></i>Centro La Crucecita</span>
+                <span class="text-xs font-bold bg-sand-500 text-navy-900 px-2.5 py-1 rounded-lg shrink-0" data-i18n="min3">3 min</span>
+              </div>
+              <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-white/10">
+                <span data-i18n="dist3"><i class="fa-solid fa-sun text-bay-500 mr-2"></i>Playa Chahué</span>
+                <span class="text-xs font-bold bg-sand-500 text-navy-900 px-2.5 py-1 rounded-lg shrink-0" data-i18n="min5">5 min</span>
+              </div>
+              <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-white/10">
+                <span data-i18n="dist4"><i class="fa-solid fa-plane-arrival text-bay-500 mr-2"></i>Aeropuerto (HUX)</span>
+                <span class="text-xs font-bold bg-white/20 text-white px-2.5 py-1 rounded-lg shrink-0" data-i18n="min18">18 min</span>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-navy-900/80 p-4 border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="text-xs text-slate-300">
+                <strong class="text-white block" data-i18n="addr_lbl">Dirección Oficial:</strong>
+                Lote 19, Manzana 7, Sector M (Vialidad 5), Santa Cruz Huatulco, Oax.
+              </div>
+              <a href="https://maps.google.com/?q=15.765269,-96.130081" target="_blank" rel="noopener noreferrer" class="shrink-0 px-3.5 py-2 rounded-xl bg-bay-600 hover:bg-bay-500 text-white text-xs font-bold transition inline-flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PLANO INTERACTIVO DEL CONJUNTO -->
+  <section id="masterplan" class="py-16 lg:py-24 bg-sand-100 border-y border-sand-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-bay-600" data-i18n="map_tag">Plano Oficial de Conjunto</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-800 mt-2" data-i18n="map_title">Ubicación de las Unidades en Blue Bay Casas</h2>
+        <p class="text-slate-600 mt-3" data-i18n="map_sub">
+          Explora la distribución arquitectónica del predio de <strong>50.00 m × 50.60 m (2,526.38 m²)</strong>. Haz clic sobre la <strong>Casa 12</strong> o la <strong>Casa 3</strong> para inspeccionar su ubicación exacta frente a las áreas comunes.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-8 bg-white rounded-3xl p-4 sm:p-6 shadow-md border border-sand-200">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-4 border-b border-slate-100 text-xs">
+            <div class="flex flex-wrap items-center gap-4">
+              <span class="inline-flex items-center gap-1.5 font-bold text-emerald-700">
+                <span class="w-3.5 h-3.5 rounded bg-emerald-500 inline-block"></span> <span data-i18n="leg_c12">Disponible — Casa 12 (Amueblada)</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 font-bold text-cyan-800">
+                <span class="w-3.5 h-3.5 rounded bg-cyan-700 inline-block"></span> <span data-i18n="leg_c3">Disponible — Casa 3 (Obra Gris)</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 font-medium text-rose-700">
+                <span class="w-3.5 h-3.5 rounded bg-rose-200 border border-rose-400 inline-block"></span> <span data-i18n="leg_sold">Vendida</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 font-medium text-slate-500">
+                <span class="w-3.5 h-3.5 rounded bg-slate-200 border border-slate-300 inline-block"></span> <span data-i18n="leg_res">Reservada / No disponible</span>
+              </span>
+            </div>
+            <span class="text-slate-400 font-medium" data-i18n="north_lbl">Norte ↑</span>
+          </div>
+
+          <div class="w-full overflow-x-auto">
+            <svg viewBox="0 0 820 620" class="w-full h-auto min-w-[600px] select-none" role="img" aria-label="Plano arquitectónico de conjunto Blue Bay Casas">
+              <rect x="70" y="45" width="700" height="530" rx="14" fill="#F8FAFC" stroke="#0F2942" stroke-width="3" />
+              <text x="420" y="30" text-anchor="middle" fill="#475569" font-size="12" font-weight="700">LÍMITE NORTE — 50.00 m</text>
+              <text x="420" y="598" text-anchor="middle" fill="#475569" font-size="12" font-weight="700">LÍMITE SUR — 50.00 m</text>
+              <text x="795" y="310" text-anchor="middle" fill="#475569" font-size="12" font-weight="700" transform="rotate(90 795,310)">LÍMITE ESTE — 50.58 m</text>
+              <rect x="12" y="45" width="46" height="530" rx="8" fill="#E2E8F0" />
+              <text x="35" y="310" text-anchor="middle" fill="#0F2942" font-size="13" font-weight="800" transform="rotate(-90 35,310)">ACCESO VIALIDAD 5 (OESTE — 50.60 m)</text>
+              <rect x="85" y="55" width="540" height="36" rx="6" fill="#E2E8F0" />
+              <text x="355" y="77" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">VIALIDAD INTERIOR NORTE (ÁREA COMÚN) →</text>
+              <rect x="85" y="529" width="540" height="36" rx="6" fill="#E2E8F0" />
+              <text x="355" y="551" text-anchor="middle" fill="#475569" font-size="11" font-weight="600">VIALIDAD INTERIOR SUR (ÁREA COMÚN) →</text>
+              <rect x="275" y="245" width="480" height="130" rx="12" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.5" />
+              <text x="325" y="314" text-anchor="middle" fill="#166534" font-size="11" font-weight="700">JARDINES</text>
+              <rect x="380" y="262" width="145" height="96" rx="10" fill="#06B6D4" stroke="#0E7490" stroke-width="2" />
+              <text x="452" y="307" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">ALBERCA</text>
+              <text x="452" y="324" text-anchor="middle" fill="#ECFEFF" font-size="10">71.25 m²</text>
+              <ellipse cx="645" cy="310" rx="78" ry="52" fill="#FEF3C7" stroke="#D97706" stroke-width="2" />
+              <text x="645" y="307" text-anchor="middle" fill="#92400E" font-size="13" font-weight="800">PALAPA</text>
+              <text x="645" y="324" text-anchor="middle" fill="#B45309" font-size="10">85.96 m²</text>
+              <rect x="85" y="275" width="175" height="70" rx="8" fill="#CBD5E1" />
+              <text x="172" y="308" text-anchor="middle" fill="#1E293B" font-size="11" font-weight="700">ACCESO PRINCIPAL</text>
+              <text x="172" y="323" text-anchor="middle" fill="#475569" font-size="10">Vialidad 5</text>
+
+              <g>
+                <rect x="95" y="102" width="165" height="74" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+                <text x="177" y="135" text-anchor="middle" fill="#475569" font-size="13" font-weight="700">CASA 11 (Tipo B)</text>
+                <text x="177" y="153" text-anchor="middle" fill="#64748B" font-size="10">105.31 m² • Reservada</text>
+              </g>
+
+              <g
+                class="lot-available cursor-pointer transition-opacity hover:opacity-95 focus:outline-none"
+                role="button"
+                tabindex="0"
+                aria-label="Inspeccionar Casa 12, disponible, amueblada, 369,000 USD"
+                onclick="selectMapUnit('casa12')"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMapUnit('casa12');}"
+                id="svg-casa12"
+              >
+                <rect x="95" y="186" width="165" height="78" rx="8" fill="#10B981" stroke="#065F46" stroke-width="2.5" />
+                <text x="177" y="216" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">CASA 12 • DISPONIBLE</text>
+                <text x="177" y="234" text-anchor="middle" fill="#ECFDF5" font-size="11" font-weight="600">Amueblada • $369,000 USD</text>
+                <text x="177" y="250" text-anchor="middle" fill="#D1FAE5" font-size="10">Tipo C • 108.94 m² priv.</text>
+              </g>
+
+              <g>
+                <rect x="285" y="102" width="102" height="130" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+                <text x="336" y="162" text-anchor="middle" fill="#475569" font-size="12" font-weight="700">CASA 10</text>
+                <text x="336" y="178" text-anchor="middle" fill="#64748B" font-size="10">87.78 m²</text>
+              </g>
+              <g>
+                <rect x="398" y="102" width="102" height="130" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+                <text x="449" y="162" text-anchor="middle" fill="#475569" font-size="12" font-weight="700">CASA 9</text>
+                <text x="449" y="178" text-anchor="middle" fill="#64748B" font-size="10">87.78 m²</text>
+              </g>
+              <g>
+                <rect x="511" y="102" width="102" height="130" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+                <text x="562" y="162" text-anchor="middle" fill="#475569" font-size="12" font-weight="700">CASA 8</text>
+                <text x="562" y="178" text-anchor="middle" fill="#64748B" font-size="10">87.78 m²</text>
+              </g>
+              <g>
+                <rect x="632" y="65" width="122" height="167" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+                <text x="693" y="145" text-anchor="middle" fill="#475569" font-size="13" font-weight="700">CASA 7</text>
+                <text x="693" y="163" text-anchor="middle" fill="#64748B" font-size="10">Tipo A • 128.64 m²</text>
+              </g>
+
+              <g>
+                <rect x="95" y="356" width="165" height="78" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+                <text x="177" y="392" text-anchor="middle" fill="#475569" font-size="13" font-weight="700">CASA 1 (Tipo A)</text>
+                <text x="177" y="409" text-anchor="middle" fill="#64748B" font-size="10">108.94 m² • Reservada</text>
+              </g>
+              <g>
+                <rect x="95" y="444" width="165" height="74" rx="8" fill="#FFE4E6" stroke="#FB7185" stroke-width="1.5" />
+                <text x="177" y="478" text-anchor="middle" fill="#9F1239" font-size="13" font-weight="700">CASA 2 • VENDIDA</text>
+                <text x="177" y="495" text-anchor="middle" fill="#BE123C" font-size="10">Tipo B • 105.31 m²</text>
+              </g>
+
+              <g
+                class="lot-available cursor-pointer transition-opacity hover:opacity-95 focus:outline-none"
+                role="button"
+                tabindex="0"
+                aria-label="Inspeccionar Casa 3, disponible, obra gris, 300,000 USD"
+                onclick="selectMapUnit('casa3')"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMapUnit('casa3');}"
+                id="svg-casa3"
+              >
+                <rect x="285" y="388" width="102" height="130" rx="8" fill="#0E7490" stroke="#091A2B" stroke-width="2.5" />
+                <text x="336" y="432" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">CASA 3</text>
+                <text x="336" y="449" text-anchor="middle" fill="#CFFAFE" font-size="10" font-weight="700">DISPONIBLE</text>
+                <text x="336" y="466" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">$300k USD</text>
+                <text x="336" y="483" text-anchor="middle" fill="#A5F3FC" font-size="9">Obra Gris</text>
+                <text x="336" y="497" text-anchor="middle" fill="#A5F3FC" font-size="9">87.78 m²</text>
+              </g>
+
+              <g>
+                <rect x="398" y="388" width="102" height="130" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+                <text x="449" y="448" text-anchor="middle" fill="#475569" font-size="12" font-weight="700">CASA 4</text>
+                <text x="449" y="464" text-anchor="middle" fill="#64748B" font-size="10">87.78 m²</text>
+              </g>
+              <g>
+                <rect x="511" y="388" width="102" height="130" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+                <text x="562" y="448" text-anchor="middle" fill="#475569" font-size="12" font-weight="700">CASA 5</text>
+                <text x="562" y="464" text-anchor="middle" fill="#64748B" font-size="10">87.78 m²</text>
+              </g>
+              <g>
+                <rect x="632" y="388" width="122" height="167" rx="8" fill="#FFE4E6" stroke="#FB7185" stroke-width="1.5" />
+                <text x="693" y="468" text-anchor="middle" fill="#9F1239" font-size="13" font-weight="700">CASA 6</text>
+                <text x="693" y="485" text-anchor="middle" fill="#BE123C" font-size="11" font-weight="700">VENDIDA</text>
+                <text x="693" y="501" text-anchor="middle" fill="#9F1239" font-size="10">Tipo A • 128.64 m²</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex gap-2">
+            <button type="button" onclick="selectMapUnit('casa12')" id="btn-map-c12" aria-pressed="true" class="flex-1 py-3 px-4 rounded-xl font-bold text-sm bg-emerald-600 text-white shadow-sm transition" data-i18n="btn_map_c12">
+              Casa 12 (Amueblada)
+            </button>
+            <button type="button" onclick="selectMapUnit('casa3')" id="btn-map-c3" aria-pressed="false" class="flex-1 py-3 px-4 rounded-xl font-bold text-sm bg-white text-navy-800 border border-sand-200 hover:bg-sand-50 transition" data-i18n="btn_map_c3">
+              Casa 3 (Obra Gris)
+            </button>
+          </div>
+
+          <div id="mapInspectorCard" class="bg-white rounded-3xl p-6 shadow-md border border-sand-200 transition-all"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PROPIEDADES -->
+  <section id="propiedades" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 lg:space-y-24">
+      <!-- Casa 12 -->
+      <div id="casa-12" class="scroll-mt-24 bg-sand-50 rounded-3xl border border-sand-200 overflow-hidden shadow-lg">
+        <div class="bg-navy-800 text-white p-6 sm:p-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-bold uppercase tracking-wider mb-3">
+              <i class="fa-solid fa-key"></i>
+              <span data-i18n="c12_badge">Llave en Mano • Totalmente Amueblada</span>
+            </div>
+            <h3 class="font-serif text-3xl sm:text-4xl font-bold" data-i18n="c12_title">Casa 12 — Modelo Tipo C</h3>
+          </div>
+          <div class="lg:text-right bg-white/10 px-6 py-4 rounded-2xl border border-white/15 shrink-0">
+            <span class="text-xs uppercase tracking-wider text-sand-500 font-bold block" data-i18n="price_lbl">Precio de Venta (Aprox.)</span>
+            <span class="font-serif text-3xl sm:text-4xl font-bold text-white">$369,000 USD</span>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-10 grid lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-6 space-y-4 min-w-0">
+            <div class="relative rounded-2xl overflow-hidden bg-navy-900 aspect-[4/3] shadow-md">
+              <img
+                id="c12-main-img"
+                src="img/casa12-fachada.webp"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/0F2942/FFFFFF?text=Casa+12+Fachada';"
+                alt="Casa 12 - Fachada Principal"
+                class="w-full h-full object-cover transition duration-500"
+              />
+              <div id="c12-img-caption" class="absolute bottom-3 left-3 bg-navy-900/80 text-white text-xs font-medium px-3 py-1.5 rounded-lg" data-i18n="c12_cap1">
+                Fachada Principal y Acceso
+              </div>
+            </div>
+
+            <div class="grid grid-cols-4 gap-2 sm:gap-3">
+              <button type="button" onclick="changeGalleryImage('c12', 'img/casa12-fachada.webp', 'Fachada Principal y Acceso', this)" class="c12-thumb ring-2 ring-bay-600 rounded-xl overflow-hidden aspect-[4/3] transition">
+                <img src="img/casa12-fachada.webp" onerror="this.onerror=null;this.src='https://placehold.co/200x150/0F2942/FFFFFF?text=Fachada';" alt="Fachada Casa 12" class="w-full h-full object-cover" />
+              </button>
+              <button type="button" onclick="changeGalleryImage('c12', 'img/casa12-sala.webp', 'Sala y Comedor Amueblados', this)" class="c12-thumb opacity-70 hover:opacity-100 rounded-xl overflow-hidden aspect-[4/3] transition">
+                <img src="img/casa12-sala.webp" onerror="this.onerror=null;this.src='https://placehold.co/200x150/0F2942/FFFFFF?text=Sala';" alt="Sala Casa 12" class="w-full h-full object-cover" />
+              </button>
+              <button type="button" onclick="changeGalleryImage('c12', 'img/casa12-cocina.webp', 'Cocina Integral Equipada', this)" class="c12-thumb opacity-70 hover:opacity-100 rounded-xl overflow-hidden aspect-[4/3] transition">
+                <img src="img/casa12-cocina.webp" onerror="this.onerror=null;this.src='https://placehold.co/200x150/0F2942/FFFFFF?text=Cocina';" alt="Cocina Casa 12" class="w-full h-full object-cover" />
+              </button>
+              <button type="button" onclick="changeGalleryImage('c12', 'img/casa12-recamara.webp', 'Recámara Principal con Clóset y A/C', this)" class="c12-thumb opacity-70 hover:opacity-100 rounded-xl overflow-hidden aspect-[4/3] transition">
+                <img src="img/casa12-recamara.webp" onerror="this.onerror=null;this.src='https://placehold.co/200x150/0F2942/FFFFFF?text=Recamara';" alt="Recámara Casa 12" class="w-full h-full object-cover" />
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 space-y-6 min-w-0">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="bg-white p-4 rounded-2xl border border-sand-200">
+                <span class="text-xs text-slate-500 block" data-i18n="lot_lbl">Terreno Privativo</span>
+                <span class="text-xl font-bold text-navy-800">108.94 m²</span>
+              </div>
+              <div class="bg-white p-4 rounded-2xl border border-sand-200">
+                <span class="text-xs text-slate-500 block" data-i18n="const_lbl">Construcción Aprox.</span>
+                <span class="text-xl font-bold text-navy-800">~160 m²</span>
+              </div>
+              <div class="bg-white p-4 rounded-2xl border border-sand-200">
+                <span class="text-xs text-slate-500 block" data-i18n="indiviso_lbl">Indiviso</span>
+                <span class="text-xl font-bold text-navy-800">8.99%</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-sand-200 flex flex-col sm:flex-row gap-3">
+              <a href="https://wa.me/528991575382?text=Hola,%20me%20interesa%20la%20Casa%2012%20amueblada%20($369,000%20USD)%20en%20Blue%20Bay%20Casas." target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-6 rounded-xl shadow-sm transition text-sm">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span data-i18n="ask_c12">Preguntar por Casa 12</span>
+              </a>
+              <a href="#contacto" class="inline-flex items-center justify-center gap-2 bg-navy-800 hover:bg-navy-700 text-white font-semibold py-3.5 px-6 rounded-xl transition text-sm">
+                <i class="fa-regular fa-calendar"></i>
+                <span data-i18n="book_visit">Agendar Visita</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Casa 3 -->
+      <div id="casa-3" class="scroll-mt-24 bg-white rounded-3xl border border-sand-200 overflow-hidden shadow-lg">
+        <div class="bg-bay-600 text-white p-6 sm:p-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/20 border border-white/30 text-white text-xs font-bold uppercase tracking-wider mb-3">
+              <i class="fa-solid fa-trowel-bricks"></i>
+              <span data-i18n="c3_badge">Obra Gris • Personaliza tus Acabados</span>
+            </div>
+            <h3 class="font-serif text-3xl sm:text-4xl font-bold" data-i18n="c3_title">Casa 3 — Modelo Tipo B</h3>
+          </div>
+          <div class="lg:text-right bg-navy-900/30 px-6 py-4 rounded-2xl border border-white/20 shrink-0">
+            <span class="text-xs uppercase tracking-wider text-bay-100 font-bold block" data-i18n="price_lbl">Precio de Venta (Aprox.)</span>
+            <span class="font-serif text-3xl sm:text-4xl font-bold text-white">$300,000 USD</span>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-10 grid lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-6 space-y-4 min-w-0">
+            <div class="relative rounded-2xl overflow-hidden bg-navy-900 aspect-[4/3] shadow-md">
+              <img
+                id="c3-main-img"
+                src="img/casa3-fachada.webp"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/0E7490/FFFFFF?text=Casa+3+Obra+Gris';"
+                alt="Casa 3 - Estructura en Obra Gris"
+                class="w-full h-full object-cover transition duration-500"
+              />
+              <div id="c3-img-caption" class="absolute bottom-3 left-3 bg-navy-900/80 text-white text-xs font-medium px-3 py-1.5 rounded-lg" data-i18n="c3_cap1">
+                Estructura Exterior en Obra Gris
+              </div>
+            </div>
+
+            <div class="grid grid-cols-4 gap-2 sm:gap-3">
+              <button type="button" onclick="changeGalleryImage('c3', 'img/casa3-fachada.webp', 'Estructura Exterior en Obra Gris', this)" class="c3-thumb ring-2 ring-bay-600 rounded-xl overflow-hidden aspect-[4/3] transition">
+                <img src="img/casa3-fachada.webp" onerror="this.onerror=null;this.src='https://placehold.co/200x150/0E7490/FFFFFF?text=Exterior';" alt="Exterior Casa 3" class="w-full h-full object-cover" />
+              </button>
+              <button type="button" onclick="changeGalleryImage('c3', 'img/casa3-interior-pb.webp', 'Planta Baja — Área Social Amplia', this)" class="c3-thumb opacity-70 hover:opacity-100 rounded-xl overflow-hidden aspect-[4/3] transition">
+                <img src="img/casa3-interior-pb.webp" onerror="this.onerror=null;this.src='https://placehold.co/200x150/0E7490/FFFFFF?text=Planta+Baja';" alt="Planta Baja Casa 3" class="w-full h-full object-cover" />
+              </button>
+              <button type="button" onclick="changeGalleryImage('c3', 'img/casa3-interior-pa.webp', 'Planta Alta — Distribución Recámaras', this)" class="c3-thumb opacity-70 hover:opacity-100 rounded-xl overflow-hidden aspect-[4/3] transition">
+                <img src="img/casa3-interior-pa.webp" onerror="this.onerror=null;this.src='https://placehold.co/200x150/0E7490/FFFFFF?text=Planta+Alta';" alt="Planta Alta Casa 3" class="w-full h-full object-cover" />
+              </button>
+              <button type="button" onclick="changeGalleryImage('c3', 'img/casa3-vista-alberca.webp', 'Cercanía a Alberca y Jardines', this)" class="c3-thumb opacity-70 hover:opacity-100 rounded-xl overflow-hidden aspect-[4/3] transition">
+                <img src="img/casa3-vista-alberca.webp" onerror="this.onerror=null;this.src='https://placehold.co/200x150/0E7490/FFFFFF?text=Alberca';" alt="Vista Alberca Casa 3" class="w-full h-full object-cover" />
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 space-y-6 min-w-0">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="bg-sand-50 p-4 rounded-2xl border border-sand-200">
+                <span class="text-xs text-slate-500 block" data-i18n="lot_lbl">Terreno Privativo</span>
+                <span class="text-xl font-bold text-navy-800">87.78 m²</span>
+              </div>
+              <div class="bg-sand-50 p-4 rounded-2xl border border-sand-200">
+                <span class="text-xs text-slate-500 block" data-i18n="status_lbl">Estado Actual</span>
+                <span class="text-xl font-bold text-bay-600" data-i18n="status_c3">Obra Gris</span>
+              </div>
+              <div class="bg-sand-50 p-4 rounded-2xl border border-sand-200">
+                <span class="text-xs text-slate-500 block" data-i18n="indiviso_lbl">Indiviso</span>
+                <span class="text-xl font-bold text-navy-800">7.24%</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-sand-200 flex flex-col sm:flex-row gap-3">
+              <a href="https://wa.me/528991575382?text=Hola,%20me%20interesa%20la%20Casa%203%20en%20obra%20gris%20($300,000%20USD)%20en%20Blue%20Bay%20Casas." target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-6 rounded-xl shadow-sm transition text-sm">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span data-i18n="ask_c3">Preguntar por Casa 3</span>
+              </a>
+              <a href="#contacto" class="inline-flex items-center justify-center gap-2 bg-navy-800 hover:bg-navy-700 text-white font-semibold py-3.5 px-6 rounded-xl transition text-sm">
+                <i class="fa-regular fa-calendar"></i>
+                <span data-i18n="book_visit">Agendar Visita</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. COMPARATIVA -->
+  <section id="comparativa" class="py-16 lg:py-24 bg-sand-100 border-t border-sand-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl shadow-md border border-sand-200 overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full min-w-[520px] text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-navy-800 text-white">
+                <th class="p-4 sm:p-5 text-xs uppercase tracking-wider font-semibold" data-i18n="tbl_feat">Característica</th>
+                <th class="p-4 sm:p-5 font-serif font-bold bg-navy-700" data-i18n="tbl_c12">Casa 12 (Tipo C)</th>
+                <th class="p-4 sm:p-5 font-serif font-bold bg-bay-600" data-i18n="tbl_c3">Casa 3 (Tipo B)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr>
+                <td class="p-4 sm:p-5 font-semibold" data-i18n="tbl_price">Precio de Venta</td>
+                <td class="p-4 sm:p-5 font-bold text-navy-800" data-i18n="tbl_price_c12">$369,000 USD (aprox.)</td>
+                <td class="p-4 sm:p-5 font-bold text-bay-600">$300,000 USD</td>
+              </tr>
+              <tr>
+                <td class="p-4 sm:p-5 font-semibold" data-i18n="tbl_status">Estado</td>
+                <td class="p-4 sm:p-5" data-i18n="tbl_status_c12">Terminada y Amueblada</td>
+                <td class="p-4 sm:p-5" data-i18n="tbl_status_c3">En Obra Gris</td>
+              </tr>
+              <tr>
+                <td class="p-4 sm:p-5 font-semibold" data-i18n="tbl_area">Superficie Privativa</td>
+                <td class="p-4 sm:p-5">108.94 m²</td>
+                <td class="p-4 sm:p-5">87.78 m²</td>
+              </tr>
+              <tr>
+                <td class="p-4 sm:p-5 font-semibold" data-i18n="indiviso_lbl">Indiviso</td>
+                <td class="p-4 sm:p-5">8.99%</td>
+                <td class="p-4 sm:p-5">7.24%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SIMULADOR Y CONTACTO -->
+  <section id="contacto" class="py-16 lg:py-24 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-start">
+      <div class="lg:col-span-5 bg-navy-800 rounded-3xl p-6 sm:p-8 border border-white/10 shadow-xl space-y-6 min-w-0">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-sand-500" data-i18n="calc_tag">Herramienta Financiera</span>
+          <h3 class="font-serif text-2xl font-bold mt-1" data-i18n="calc_title">Simulador de Enganche</h3>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <label for="calcProperty" class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="calc_prop_lbl">Residencia:</label>
+            <select id="calcProperty" onchange="updateCalculator()" class="w-full bg-navy-900 border border-white/20 rounded-xl px-4 py-3 text-sm text-white">
+              <option value="369000" data-i18n="calc_prop_c12">Casa 12 — Amueblada ($369,000 USD)</option>
+              <option value="300000" data-i18n="calc_prop_c3">Casa 3 — Obra Gris ($300,000 USD)</option>
+            </select>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-xs mb-1.5">
+              <label for="calcDownRange" class="font-semibold text-slate-300" data-i18n="calc_down_lbl">Enganche:</label>
+              <span id="calcDownPctLabel" class="font-bold text-sand-500">30%</span>
+            </div>
+            <input id="calcDownRange" type="range" min="10" max="80" step="5" value="30" oninput="updateCalculator()" class="w-full accent-sand-500 cursor-pointer" />
+          </div>
+
+          <div>
+            <label for="calcFx" class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="calc_fx_lbl">Tipo de cambio (MXN / USD):</label>
+            <input id="calcFx" type="number" step="0.1" value="20.0" oninput="updateCalculator()" class="w-full bg-navy-900 border border-white/20 rounded-xl px-4 py-2.5 text-sm text-white" />
+          </div>
+        </div>
+
+        <div class="bg-navy-900/90 rounded-2xl p-5 border border-white/10 space-y-3">
+          <div class="flex justify-between items-center gap-2">
+            <span class="text-xs text-slate-400" data-i18n="calc_down_est">Enganche estimado:</span>
+            <div class="text-right">
+              <span id="resDownUsd" class="text-lg font-bold text-white block">$110,700 USD</span>
+              <span id="resDownMxn" class="text-xs text-bay-500">≈ $2,214,000 MXN</span>
+            </div>
+          </div>
+          <div class="border-t border-white/10 pt-3 flex justify-between items-center gap-2">
+            <span class="text-xs text-slate-400" data-i18n="calc_bal_est">Saldo a la escrituración:</span>
+            <div class="text-right">
+              <span id="resBalUsd" class="text-lg font-bold text-sand-500 block">$258,300 USD</span>
+              <span id="resBalMxn" class="text-xs text-slate-300">≈ $5,166,000 MXN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 bg-white text-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl min-w-0">
+        <div class="pb-5 mb-5 border-b border-slate-100 space-y-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-bay-600" data-i18n="contact_tag">Atención Personalizada</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy-800 mt-1" data-i18n="contact_title">Agenda una Visita o Recorrido Virtual</h2>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div class="bg-sand-50 border border-sand-200 rounded-2xl p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold block" data-i18n="advisor_es_role">Asesor Comercial Directo</span>
+                <span class="font-bold text-navy-800 text-sm block mt-0.5">Ing. Martín Dennis</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <a href="https://wa.me/528991575382?text=Hola%20Ing.%20Mart%C3%ADn%20Dennis,%20me%20interesa%20recibir%20informaci%C3%B3n%20sobre%20Blue%20Bay%20Casas%20Huatulco." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold px-3 py-2 rounded-xl transition">
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <span>+52 (899) 157 5382</span>
+                </a>
+                <a href="tel:+528991575382" class="inline-flex items-center gap-1.5 bg-navy-800 hover:bg-navy-700 text-white text-xs font-semibold px-3 py-2 rounded-xl transition">
+                  <i class="fa-solid fa-phone"></i>
+                  <span data-i18n="call_btn">Llamar</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="bg-sand-50 border border-sand-200 rounded-2xl p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold block">English Representative</span>
+                <span class="font-bold text-navy-800 text-sm block mt-0.5">C. Ignacio Barrera</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <a href="https://wa.me/19562715156?text=Hello%20Ignacio%2C%20I%20would%20like%20information%20about%20Blue%20Bay%20Casas%20in%20Huatulco." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold px-3 py-2 rounded-xl transition">
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <span>+1 (956) 271 5156</span>
+                </a>
+                <a href="tel:+19562715156" class="inline-flex items-center gap-1.5 bg-navy-800 hover:bg-navy-700 text-white text-xs font-semibold px-3 py-2 rounded-xl transition">
+                  <i class="fa-solid fa-phone"></i>
+                  <span data-i18n="call_btn">Llamar</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form id="leadForm" onsubmit="handleLeadSubmit(event)" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="leadName" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_name">Nombre completo *</label>
+              <input id="leadName" type="text" required placeholder="Ej. Carlos Mendoza" data-i18n-placeholder="ph_name" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm" />
+            </div>
+            <div>
+              <label for="leadPhone" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_phone">Teléfono / WhatsApp *</label>
+              <input id="leadPhone" type="tel" required placeholder="Ej. +52 55 1234 5678" data-i18n-placeholder="ph_phone" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="leadEmail" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_email">Correo electrónico</label>
+              <input id="leadEmail" type="email" placeholder="nombre@correo.com" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm" />
+            </div>
+            <div>
+              <label for="leadInterest" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_interest">Propiedad de interés *</label>
+              <select id="leadInterest" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm bg-white">
+                <option value="Casa 12 ($369,000 USD - Amueblada)" data-i18n="opt_c12">Casa 12 ($369,000 USD — Amueblada)</option>
+                <option value="Casa 3 ($300,000 USD - Obra Gris)" data-i18n="opt_c3">Casa 3 ($300,000 USD — Obra Gris)</option>
+                <option value="Ambas propiedades (Casa 12 y Casa 3)" data-i18n="opt_both">Ambas propiedades (Casa 12 y Casa 3)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="leadMessage" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_msg">Mensaje</label>
+            <textarea id="leadMessage" rows="3" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm"></textarea>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <button type="submit" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 px-6 rounded-xl shadow-md transition flex items-center justify-center gap-2 text-sm">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span data-i18n="btn_wa_submit">Enviar Solicitud por WhatsApp</span>
+            </button>
+            <button type="button" onclick="saveLeadOnly()" class="bg-navy-800 hover:bg-navy-700 text-white font-semibold py-4 px-6 rounded-xl transition text-sm" data-i18n="btn_call_req">
+              Solicitar Llamada
+            </button>
+          </div>
+        </form>
+
+        <div id="formFeedback" class="hidden mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm flex items-start gap-3">
+          <i class="fa-solid fa-circle-check text-emerald-600 text-lg mt-0.5 shrink-0"></i>
+          <div>
+            <strong class="block" data-i18n="fb_title">¡Solicitud registrada con éxito!</strong>
+            <span id="formFeedbackText" class="text-xs text-emerald-800">El Ing. Martín Dennis te contactará a la brevedad.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER -->
+  <footer class="bg-navy-900 border-t border-white/10 text-slate-400 py-10 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+        <div class="min-w-0">
+          <span class="font-serif font-bold text-white text-base tracking-wide block">BLUE BAY CASAS — HUATULCO</span>
+          <span class="block mt-1">Lote 19, Manzana 7, Sector "M", Santa Cruz Huatulco, Oaxaca, México.</span>
+          <p class="mt-2 text-slate-500" data-i18n="footer_sub">Régimen de Propiedad en Condominio • 12 Unidades • Precios y disponibilidad sujetos a cambio.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3 lg:max-w-2xl w-full">
+          <div class="bg-navy-800 rounded-2xl p-4 border border-white/10 flex flex-col justify-between gap-3 text-slate-200">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-sand-500 font-semibold block" data-i18n="advisor_es_role">Asesor Comercial Directo</span>
+              <div class="font-bold text-white text-sm mt-0.5">Ing. Martín Dennis</div>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <a href="https://wa.me/528991575382?text=Hola%20Ing.%20Mart%C3%ADn%20Dennis,%20me%20interesa%20recibir%20informaci%C3%B3n%20sobre%20Blue%20Bay%20Casas%20Huatulco." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-3 py-2 rounded-xl transition">
+                <i class="fa-brands fa-whatsapp"></i> +52 (899) 157 5382
+              </a>
+              <a href="tel:+528991575382" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-white font-semibold px-3 py-2 rounded-xl transition">
+                <i class="fa-solid fa-phone"></i> <span data-i18n="call_btn">Llamar</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-navy-800 rounded-2xl p-4 border border-white/10 flex flex-col justify-between gap-3 text-slate-200">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-bay-500 font-semibold block">English Representative</span>
+              <div class="font-bold text-white text-sm mt-0.5">C. Ignacio Barrera</div>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <a href="https://wa.me/19562715156?text=Hello%20Ignacio%2C%20I%20would%20like%20information%20about%20Blue%20Bay%20Casas%20in%20Huatulco." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-3 py-2 rounded-xl transition">
+                <i class="fa-brands fa-whatsapp"></i> +1 (956) 271 5156
+              </a>
+              <a href="tel:+19562715156" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-white font-semibold px-3 py-2 rounded-xl transition">
+                <i class="fa-solid fa-phone"></i> <span data-i18n="call_btn">Llamar</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER_ES = "528991575382";
+    const WHATSAPP_NUMBER_EN = "19562715156";
+    let currentLang = "es";
+    let currentMapUnit = "casa12";
+
+    const i18n = {
+      es: {
+        page_title: "Blue Bay Casas | Residencias en Condominio en Santa Cruz Huatulco, Oaxaca",
+        page_desc: "Últimas 2 residencias disponibles en Blue Bay Casas, Santa Cruz Huatulco. Casa 12 amueblada llave en mano ($369,000 USD) y Casa 3 en obra gris ($300,000 USD).",
+        nav_dev: "El Desarrollo",
+        nav_map: "Plano del Conjunto",
+        nav_c12: "Casa 12",
+        nav_c3: "Casa 3",
+        nav_comp: "Comparativa",
+        nav_contact: "Contacto",
+        nav_c12_m: "Casa 12 — Amueblada ($369,000 USD)",
+        nav_c3_m: "Casa 3 — Obra Gris ($300,000 USD)",
+        nav_comp_m: "Tabla Comparativa",
+        nav_contact_m: "Agendar Visita / Contacto",
+        nav_wa: "WhatsApp Directo",
+        hero_badge: "Régimen en Condominio • Santa Cruz Huatulco, Oaxaca",
+        hero_title: 'Exclusividad y Plusvalía en <span class="text-sand-500">Bahías de Huatulco</span>',
+        hero_sub: 'Privada residencial boutique de solo <strong>12 residencias</strong> sobre <strong>2,526.38 m²</strong> en el Sector M. Últimas <strong>2 unidades disponibles</strong> listas para escriturar: <strong>Casa 12</strong> (Terminada y Amueblada) y <strong>Casa 3</strong> (En Obra Gris).',
+        hero_cta1: "Ver Últimas 2 Casas",
+        hero_cta2: "Agendar Visita o Videollamada",
+        stat1_lbl: "Baja Densidad",
+        stat1_val: "12 Casas",
+        stat1_sub: "Solo 2 disponibles (Núm. 12 y 3)",
+        stat2_lbl: "Superficie Total",
+        stat3_lbl: "Áreas Comunes (52%)",
+        stat3_sub: "Alberca, palapa y 601 m² verdes",
+        stat4_lbl: "Certeza Jurídica",
+        stat4_sub: "Normativa urbana y condominio",
+        vid_location: "Video Ubicación y Entorno",
+        vid_model: "Video Casa Muestra (Interior)",
+        dev_tag: "Ubicación Estratégica & Arquitectura",
+        dev_title: "Un enclave privado diseñado bajo los lineamientos de FONATUR",
+        dev_p1: '<strong>Blue Bay Casas</strong> se ubica en el <strong>Lote 19, Manzana 7, Sector "M"</strong> en Santa Cruz Huatulco, con acceso directo desde <strong>Vialidad 5</strong>.',
+        dev_p2: 'Más de la mitad del terreno (<strong>52.01%</strong>) está destinada a áreas comunes y espacios abiertos bajo el <strong>Régimen de Propiedad en Condominio</strong>.',
+        am1_t: "Alberca Recreativa",
+        am1_d: "71.25 m² en el corazón del conjunto.",
+        am2_t: "Palapa Social",
+        am2_d: "85.96 m² de área cubierta para convivencia.",
+        am3_t: "Jardines y Andadores",
+        am3_d: "601.61 m² de áreas verdes arboladas.",
+        am4_t: "Infraestructura Completa",
+        am4_d: "462.02 m² de vialidades interiores y cisterna común.",
+        conn_tag: "Conectividad en Huatulco",
+        dist1: '<i class="fa-solid fa-water text-bay-500 mr-2"></i>Bahía Santa Cruz y Marina',
+        dist2: '<i class="fa-solid fa-store text-bay-500 mr-2"></i>Centro La Crucecita',
+        dist3: '<i class="fa-solid fa-sun text-bay-500 mr-2"></i>Playa Chahué',
+        dist4: '<i class="fa-solid fa-plane-arrival text-bay-500 mr-2"></i>Aeropuerto (HUX)',
+        min3: "3 min",
+        min4: "4 min",
+        min5: "5 min",
+        min18: "18 min",
+        addr_lbl: "Dirección Oficial:",
+        map_tag: "Plano Oficial de Conjunto",
+        map_title: "Ubicación de las Unidades en Blue Bay Casas",
+        map_sub: 'Explora la distribución arquitectónica del predio de <strong>50.00 m × 50.60 m (2,526.38 m²)</strong>. Haz clic sobre la <strong>Casa 12</strong> o la <strong>Casa 3</strong> para inspeccionar su ubicación exacta frente a las áreas comunes.',
+        leg_c12: "Disponible — Casa 12 (Amueblada)",
+        leg_c3: "Disponible — Casa 3 (Obra Gris)",
+        leg_sold: "Vendida",
+        leg_res: "Reservada / No disponible",
+        north_lbl: "Norte ↑",
+        btn_map_c12: "Casa 12 (Amueblada)",
+        btn_map_c3: "Casa 3 (Obra Gris)",
+        c12_badge: "Llave en Mano • Totalmente Amueblada",
+        c12_title: "Casa 12 — Modelo Tipo C",
+        c12_cap1: "Fachada Principal y Acceso",
+        price_lbl: "Precio de Venta (Aprox.)",
+        lot_lbl: "Terreno Privativo",
+        const_lbl: "Construcción Aprox.",
+        indiviso_lbl: "Indiviso",
+        ask_c12: "Preguntar por Casa 12",
+        book_visit: "Agendar Visita",
+        c3_badge: "Obra Gris • Personaliza tus Acabados",
+        c3_title: "Casa 3 — Modelo Tipo B",
+        c3_cap1: "Estructura Exterior en Obra Gris",
+        status_lbl: "Estado Actual",
+        status_c3: "Obra Gris",
+        ask_c3: "Preguntar por Casa 3",
+        tbl_feat: "Característica",
+        tbl_c12: "Casa 12 (Tipo C)",
+        tbl_c3: "Casa 3 (Tipo B)",
+        tbl_price: "Precio de Venta",
+        tbl_price_c12: "$369,000 USD (aprox.)",
+        tbl_status: "Estado",
+        tbl_status_c12: "Terminada y Amueblada",
+        tbl_status_c3: "En Obra Gris",
+        tbl_area: "Superficie Privativa",
+        calc_tag: "Herramienta Financiera",
+        calc_title: "Simulador de Enganche",
+        calc_prop_lbl: "Residencia:",
+        calc_prop_c12: "Casa 12 — Amueblada ($369,000 USD)",
+        calc_prop_c3: "Casa 3 — Obra Gris ($300,000 USD)",
+        calc_down_lbl: "Enganche:",
+        calc_fx_lbl: "Tipo de cambio (MXN / USD):",
+        calc_down_est: "Enganche estimado:",
+        calc_bal_est: "Saldo a la escrituración:",
+        contact_tag: "Atención Personalizada",
+        contact_title: "Agenda una Visita o Recorrido Virtual",
+        advisor_es_role: "Asesor Comercial Directo",
+        call_btn: "Llamar",
+        lbl_name: "Nombre completo *",
+        ph_name: "Ej. Carlos Mendoza",
+        lbl_phone: "Teléfono / WhatsApp *",
+        ph_phone: "Ej. +52 55 1234 5678",
+        lbl_email: "Correo electrónico",
+        lbl_interest: "Propiedad de interés *",
+        opt_c12: "Casa 12 ($369,000 USD — Amueblada)",
+        opt_c3: "Casa 3 ($300,000 USD — Obra Gris)",
+        opt_both: "Ambas propiedades (Casa 12 y Casa 3)",
+        lbl_msg: "Mensaje",
+        btn_wa_submit: "Enviar Solicitud por WhatsApp",
+        btn_call_req: "Solicitar Llamada",
+        fb_title: "¡Solicitud registrada con éxito!",
+        fb_call: "Guardamos tu solicitud para que el Ing. Martín Dennis te llame.",
+        footer_sub: "Régimen de Propiedad en Condominio • 12 Unidades • Precios y disponibilidad sujetos a cambio."
+      },
+      en: {
+        page_title: "Blue Bay Casas | Condominium Residences in Santa Cruz Huatulco, Oaxaca",
+        page_desc: "Last 2 residences available at Blue Bay Casas, Santa Cruz Huatulco. House 12 turnkey furnished ($369,000 USD) and House 3 gray shell ($300,000 USD).",
+        nav_dev: "Development",
+        nav_map: "Master Plan",
+        nav_c12: "House 12",
+        nav_c3: "House 3",
+        nav_comp: "Comparison",
+        nav_contact: "Contact",
+        nav_c12_m: "House 12 — Furnished ($369,000 USD)",
+        nav_c3_m: "House 3 — Gray Shell ($300,000 USD)",
+        nav_comp_m: "Comparison Table",
+        nav_contact_m: "Book Visit / Contact",
+        nav_wa: "Direct WhatsApp",
+        hero_badge: "Condominium Regime • Santa Cruz Huatulco, Oaxaca",
+        hero_title: 'Exclusivity & Value in <span class="text-sand-500">Bays of Huatulco</span>',
+        hero_sub: 'Boutique gated community of only <strong>12 residences</strong> on <strong>2,526.38 m²</strong> in Sector M. Last <strong>2 units available</strong> ready for closing: <strong>House 12</strong> (Turnkey & Furnished) and <strong>House 3</strong> (Gray Shell).',
+        hero_cta1: "See Last 2 Houses",
+        hero_cta2: "Book Visit or Video Call",
+        stat1_lbl: "Low Density",
+        stat1_val: "12 Houses",
+        stat1_sub: "Only 2 available (#12 and #3)",
+        stat2_lbl: "Total Lot Area",
+        stat3_lbl: "Common Areas (52%)",
+        stat3_sub: "Pool, palapa & 601 m² green areas",
+        stat4_lbl: "Legal Certainty",
+        stat4_sub: "FONATUR urban & condo rules",
+        vid_location: "Location & Surroundings Video",
+        vid_model: "Model House Video (Interior)",
+        dev_tag: "Strategic Location & Architecture",
+        dev_title: "A private enclave designed under FONATUR guidelines",
+        dev_p1: '<strong>Blue Bay Casas</strong> is located at <strong>Lot 19, Block 7, Sector "M"</strong> in Santa Cruz Huatulco, with direct access from <strong>Vialidad 5</strong>.',
+        dev_p2: 'Over half of the land (<strong>52.01%</strong>) is dedicated to common areas and open spaces under the <strong>Condominium Property Regime</strong>.',
+        am1_t: "Recreation Pool",
+        am1_d: "71.25 m² at the heart of the community.",
+        am2_t: "Social Palapa",
+        am2_d: "85.96 m² covered gathering area.",
+        am3_t: "Gardens & Walkways",
+        am3_d: "601.61 m² of landscaped green areas.",
+        am4_t: "Full Infrastructure",
+        am4_d: "462.02 m² internal roads & shared cistern.",
+        conn_tag: "Connectivity in Huatulco",
+        dist1: '<i class="fa-solid fa-water text-bay-500 mr-2"></i>Santa Cruz Bay & Marina',
+        dist2: '<i class="fa-solid fa-store text-bay-500 mr-2"></i>La Crucecita Center',
+        dist3: '<i class="fa-solid fa-sun text-bay-500 mr-2"></i>Chahué Beach',
+        dist4: '<i class="fa-solid fa-plane-arrival text-bay-500 mr-2"></i>Airport (HUX)',
+        min3: "3 min",
+        min4: "4 min",
+        min5: "5 min",
+        min18: "18 min",
+        addr_lbl: "Official Address:",
+        map_tag: "Official Master Plan",
+        map_title: "Unit Locations at Blue Bay Casas",
+        map_sub: 'Explore the <strong>50.00 m × 50.60 m (2,526.38 m²)</strong> site layout. Click <strong>House 12</strong> or <strong>House 3</strong> to inspect its exact position facing the common areas.',
+        leg_c12: "Available — House 12 (Furnished)",
+        leg_c3: "Available — House 3 (Gray Shell)",
+        leg_sold: "Sold",
+        leg_res: "Reserved / Unavailable",
+        north_lbl: "North ↑",
+        btn_map_c12: "House 12 (Furnished)",
+        btn_map_c3: "House 3 (Gray Shell)",
+        c12_badge: "Turnkey • Fully Furnished",
+        c12_title: "House 12 — Type C Model",
+        c12_cap1: "Main Facade & Entrance",
+        price_lbl: "Asking Price (Approx.)",
+        lot_lbl: "Private Lot",
+        const_lbl: "Approx. Build Area",
+        indiviso_lbl: "Co-ownership Share",
+        ask_c12: "Inquire About House 12",
+        book_visit: "Book a Visit",
+        c3_badge: "Gray Shell • Customize Finishes",
+        c3_title: "House 3 — Type B Model",
+        c3_cap1: "Exterior Structure in Gray Shell",
+        status_lbl: "Current Status",
+        status_c3: "Gray Shell",
+        ask_c3: "Inquire About House 3",
+        tbl_feat: "Feature",
+        tbl_c12: "House 12 (Type C)",
+        tbl_c3: "House 3 (Type B)",
+        tbl_price: "Asking Price",
+        tbl_price_c12: "$369,000 USD (approx.)",
+        tbl_status: "Condition",
+        tbl_status_c12: "Finished & Furnished",
+        tbl_status_c3: "Gray Shell",
+        tbl_area: "Private Lot Area",
+        calc_tag: "Financial Tool",
+        calc_title: "Down Payment Calculator",
+        calc_prop_lbl: "Residence:",
+        calc_prop_c12: "House 12 — Furnished ($369,000 USD)",
+        calc_prop_c3: "House 3 — Gray Shell ($300,000 USD)",
+        calc_down_lbl: "Down payment:",
+        calc_fx_lbl: "Exchange rate (MXN / USD):",
+        calc_down_est: "Estimated down payment:",
+        calc_bal_est: "Balance at closing:",
+        contact_tag: "Personalized Service",
+        contact_title: "Schedule a Visit or Virtual Tour",
+        advisor_es_role: "Direct Sales Advisor",
+        call_btn: "Call",
+        lbl_name: "Full name *",
+        ph_name: "e.g. John Smith",
+        lbl_phone: "Phone / WhatsApp *",
+        ph_phone: "e.g. +1 956 555 0199",
+        lbl_email: "Email address",
+        lbl_interest: "Property of interest *",
+        opt_c12: "House 12 ($369,000 USD — Furnished)",
+        opt_c3: "House 3 ($300,000 USD — Gray Shell)",
+        opt_both: "Both properties (House 12 & House 3)",
+        lbl_msg: "Message",
+        btn_wa_submit: "Send Request via WhatsApp",
+        btn_call_req: "Request a Call",
+        fb_title: "Request submitted successfully!",
+        fb_call: "We saved your request so our team can call you shortly.",
+        footer_sub: "Condominium Property Regime • 12 Units • Prices and availability subject to change."
+      }
+    };
+
+    const mapUnitsData = {
+      casa12: {
+        es: {
+          badge: "Disponible • Llave en Mano",
+          badgeClass: "bg-emerald-100 text-emerald-800",
+          title: "Casa 12 (Modelo Tipo C)",
+          price: "$369,000 USD (aprox.)",
+          areaLbl: "Superficie privativa:",
+          area: "108.94 m² privativos (16.26 m × 6.70 m)",
+          indivisoLbl: "Indiviso:",
+          indiviso: "8.99% (118.06 m² indivisos)",
+          desc: "Ubicada al oeste frente a Vialidad 5, con acceso inmediato a jardines centrales y alberca. Totalmente terminada y amueblada.",
+          cta: "Ver Ficha Técnica Completa",
+          ask: "Preguntar por esta casa",
+          waPhone: WHATSAPP_NUMBER_ES,
+          waText: "Hola Ing. Martín Dennis, vi la Casa 12 ($369,000 USD, amueblada) en Blue Bay Casas Huatulco y deseo información."
+        },
+        en: {
+          badge: "Available • Turnkey",
+          badgeClass: "bg-emerald-100 text-emerald-800",
+          title: "House 12 (Type C Model)",
+          price: "$369,000 USD (approx.)",
+          areaLbl: "Private lot area:",
+          area: "108.94 m² private (16.26 m × 6.70 m)",
+          indivisoLbl: "Co-ownership share:",
+          indiviso: "8.99% (118.06 m² common share)",
+          desc: "Located on the west side facing Vialidad 5, with direct access to central gardens and pool. Fully finished and furnished.",
+          cta: "View Full Specs",
+          ask: "Inquire about this house",
+          waPhone: WHATSAPP_NUMBER_EN,
+          waText: "Hello Ignacio, I saw House 12 ($369,000 USD, furnished) at Blue Bay Casas Huatulco and would like more info."
+        },
+        anchor: "#casa-12",
+        btnClass: "bg-emerald-600 hover:bg-emerald-700"
+      },
+      casa3: {
+        es: {
+          badge: "Disponible • Obra Gris",
+          badgeClass: "bg-sky-100 text-sky-800",
+          title: "Casa 3 (Modelo Tipo B)",
+          price: "$300,000 USD",
+          areaLbl: "Superficie privativa:",
+          area: "87.78 m² privativos (13.22 m × 6.64 m)",
+          indivisoLbl: "Indiviso:",
+          indiviso: "7.24% (95.13 m² indivisos)",
+          desc: "Ubicada en el sector interior sur con colindancia a andadores de área común. Ideal para personalizar acabados.",
+          cta: "Ver Ficha Técnica Completa",
+          ask: "Preguntar por esta casa",
+          waPhone: WHATSAPP_NUMBER_ES,
+          waText: "Hola Ing. Martín Dennis, vi la Casa 3 ($300,000 USD, obra gris) en Blue Bay Casas Huatulco y deseo información."
+        },
+        en: {
+          badge: "Available • Gray Shell",
+          badgeClass: "bg-sky-100 text-sky-800",
+          title: "House 3 (Type B Model)",
+          price: "$300,000 USD",
+          areaLbl: "Private lot area:",
+          area: "87.78 m² private (13.22 m × 6.64 m)",
+          indivisoLbl: "Co-ownership share:",
+          indiviso: "7.24% (95.13 m² common share)",
+          desc: "Located in the south interior sector adjacent to common walkways. Ideal for customizing interior finishes.",
+          cta: "View Full Specs",
+          ask: "Inquire about this house",
+          waPhone: WHATSAPP_NUMBER_EN,
+          waText: "Hello Ignacio, I saw House 3 ($300,000 USD, gray shell) at Blue Bay Casas Huatulco and would like more info."
+        },
+        anchor: "#casa-3",
+        btnClass: "bg-bay-600 hover:bg-bay-500"
+      }
+    };
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      const dict = i18n[lang] || i18n.es;
+
+      document.title = dict.page_title;
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute("content", dict.page_desc);
+
+      const labelEl = document.getElementById("langLabel");
+      if (labelEl) labelEl.textContent = lang === "es" ? "EN" : "ES";
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.dataset.i18n;
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+
+      document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+        const key = el.dataset.i18nPlaceholder;
+        if (dict[key] !== undefined) el.placeholder = dict[key];
+      });
+
+      const svg = document.querySelector("#masterplan svg");
+      if (svg) {
+        svg.setAttribute(
+          "aria-label",
+          lang === "en"
+            ? "Blue Bay Casas architectural master plan"
+            : "Plano arquitectónico de conjunto Blue Bay Casas"
+        );
+      }
+      const c12Svg = document.getElementById("svg-casa12");
+      if (c12Svg) {
+        c12Svg.setAttribute(
+          "aria-label",
+          lang === "en"
+            ? "Inspect House 12, available, furnished, 369,000 USD"
+            : "Inspeccionar Casa 12, disponible, amueblada, 369,000 USD"
+        );
+      }
+      const c3Svg = document.getElementById("svg-casa3");
+      if (c3Svg) {
+        c3Svg.setAttribute(
+          "aria-label",
+          lang === "en"
+            ? "Inspect House 3, available, gray shell, 300,000 USD"
+            : "Inspeccionar Casa 3, disponible, obra gris, 300,000 USD"
+        );
+      }
+
+      selectMapUnit(currentMapUnit);
+    }
+
+    function toggleLanguage() {
+      applyLanguage(currentLang === "es" ? "en" : "es");
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById("mobileMenu").classList.toggle("hidden");
+    }
+
+    function selectMapUnit(unitKey) {
+      const unit = mapUnitsData[unitKey];
+      if (!unit) return;
+      currentMapUnit = unitKey;
+      const data = unit[currentLang] || unit.es;
+
+      const btn12 = document.getElementById("btn-map-c12");
+      const btn3 = document.getElementById("btn-map-c3");
+
+      if (unitKey === "casa12") {
+        btn12.className = "flex-1 py-3 px-4 rounded-xl font-bold text-sm bg-emerald-600 text-white shadow-sm transition";
+        btn12.setAttribute("aria-pressed", "true");
+        btn3.className = "flex-1 py-3 px-4 rounded-xl font-bold text-sm bg-white text-navy-800 border border-sand-200 hover:bg-sand-50 transition";
+        btn3.setAttribute("aria-pressed", "false");
+      } else {
+        btn3.className = "flex-1 py-3 px-4 rounded-xl font-bold text-sm bg-bay-600 text-white shadow-sm transition";
+        btn3.setAttribute("aria-pressed", "true");
+        btn12.className = "flex-1 py-3 px-4 rounded-xl font-bold text-sm bg-white text-navy-800 border border-sand-200 hover:bg-sand-50 transition";
+        btn12.setAttribute("aria-pressed", "false");
+      }
+
+      document.getElementById("mapInspectorCard").innerHTML = `
+        <span class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider ${data.badgeClass} mb-3">${data.badge}</span>
+        <h3 class="font-serif text-2xl font-bold text-navy-800">${data.title}</h3>
+        <p class="text-xl font-bold text-bay-600 mt-1">${data.price}</p>
+        <div class="my-4 p-3.5 rounded-2xl bg-sand-50 border border-sand-200 space-y-1.5 text-xs text-slate-700">
+          <div><strong>${data.areaLbl}</strong> ${data.area}</div>
+          <div><strong>${data.indivisoLbl}</strong> ${data.indiviso}</div>
+        </div>
+        <p class="text-sm text-slate-600 leading-relaxed mb-5">${data.desc}</p>
+        <div class="space-y-2.5">
+          <a href="${unit.anchor}" class="w-full py-3 px-4 rounded-xl ${unit.btnClass} text-white font-bold text-sm flex items-center justify-center gap-2 transition">
+            <span>${data.cta}</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="https://wa.me/${data.waPhone}?text=${encodeURIComponent(data.waText)}" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-white border border-slate-300 hover:bg-slate-50 text-navy-800 font-bold text-sm flex items-center justify-center gap-2 transition">
+            <i class="fa-brands fa-whatsapp text-emerald-600 text-base"></i>
+            <span>${data.ask}</span>
+          </a>
+        </div>
+      `;
+    }
+
+    function changeGalleryImage(prefix, src, caption, thumbEl) {
+      const mainImg = document.getElementById(`${prefix}-main-img`);
+      const captionEl = document.getElementById(`${prefix}-img-caption`);
+      if (mainImg) mainImg.src = src;
+      if (captionEl) captionEl.textContent = caption;
+
+      document.querySelectorAll(`.${prefix}-thumb`).forEach((btn) => {
+        btn.classList.remove("ring-2", "ring-bay-600");
+        btn.classList.add("opacity-70");
+      });
+      if (thumbEl) {
+        thumbEl.classList.remove("opacity-70");
+        thumbEl.classList.add("ring-2", "ring-bay-600");
+      }
+    }
+
+    function formatUsd(n) {
+      return "$" + Math.round(n).toLocaleString("en-US") + " USD";
+    }
+    function formatMxn(n) {
+      return "≈ $" + Math.round(n).toLocaleString("es-MX") + " MXN";
+    }
+
+    function updateCalculator() {
+      const price = Number(document.getElementById("calcProperty").value) || 369000;
+      const pct = Number(document.getElementById("calcDownRange").value) || 30;
+      const fx = Number(document.getElementById("calcFx").value) || 20;
+
+      const downUsd = price * (pct / 100);
+      const balUsd = price - downUsd;
+
+      document.getElementById("calcDownPctLabel").textContent = `${pct}%`;
+      document.getElementById("resDownUsd").textContent = formatUsd(downUsd);
+      document.getElementById("resDownMxn").textContent = formatMxn(downUsd * fx);
+      document.getElementById("resBalUsd").textContent = formatUsd(balUsd);
+      document.getElementById("resBalMxn").textContent = formatMxn(balUsd * fx);
+    }
+
+    function collectLead() {
+      return {
+        name: document.getElementById("leadName").value.trim(),
+        phone: document.getElementById("leadPhone").value.trim(),
+        email: document.getElementById("leadEmail").value.trim(),
+        interest: document.getElementById("leadInterest").value,
+        message: document.getElementById("leadMessage").value.trim(),
+        date: new Date().toISOString()
+      };
+    }
+
+    function saveLeadOnly() {
+      const lead = collectLead();
+      const leads = JSON.parse(localStorage.getItem("bluebay_leads") || "[]");
+      leads.push(lead);
+      localStorage.setItem("bluebay_leads", JSON.stringify(leads));
+      const dict = i18n[currentLang] || i18n.es;
+      const fbTitle = document.querySelector("#formFeedback strong");
+      if (fbTitle) fbTitle.textContent = dict.fb_title;
+      document.getElementById("formFeedbackText").textContent = dict.fb_call;
+      document.getElementById("formFeedback").classList.remove("hidden");
+    }
+
+    function handleLeadSubmit(event) {
+      event.preventDefault();
+      const lead = collectLead();
+      saveLeadOnly();
+      const phone = currentLang === "en" ? WHATSAPP_NUMBER_EN : WHATSAPP_NUMBER_ES;
+      const text =
+        currentLang === "en"
+          ? `Hello Ignacio, I am ${lead.name} (${lead.phone}). Interested in: ${lead.interest}. ${lead.message}`
+          : `Hola Ing. Martín Dennis, soy ${lead.name} (${lead.phone}). Me interesa: ${lead.interest}. ${lead.message}`;
+      window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+    }
+
+    selectMapUnit("casa12");
+    updateCalculator();
+  </script>
+</body>
+</html>
